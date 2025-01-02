@@ -18,7 +18,9 @@ A two-stage OTA typically consists of two cascaded amplifier stages. The first s
 
 ***
 
-## **Simulation results**
+## [Simulation results](https://github.com/YashEkhande04/2Stage-OTA/tree/d77d9c57111b1ab518d4f750ed19980130c85e78/Sim%20Result%20images)
+
+***
 
 ![TRANSIENT ANALYSIS](https://github.com/user-attachments/assets/7584a7e9-9109-49d6-b4f4-a2accd4c1f64)
 
@@ -63,7 +65,7 @@ The two-stage operational transconductance amplifier (OTA) is a widely used anal
 
 ***
 
-## Simulation of this circuit
+## [Simulation of this Circuit](https://github.com/YashEkhande04/2Stage-OTA/tree/d77d9c57111b1ab518d4f750ed19980130c85e78/2stageOTA)
 
 ***
 Installation of eSim : link for installation - `https://esim.fossee.in/downloads `
