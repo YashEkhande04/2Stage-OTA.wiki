@@ -1,4 +1,4 @@
-# **Two Stage Operational Transconductance Amplifier**
+# [Two Stage Operational transconductance Amplifier](https://github.com/YashEkhande04/2Stage-OTA/tree/main/DOCUMENTS)
 
 ***
 
